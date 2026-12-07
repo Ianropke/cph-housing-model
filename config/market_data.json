@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T11:27:23.495854+00:00",
-  "last_updated": "2026-12-06",
+  "generated_at": "2026-12-07T12:45:17.103858+00:00",
+  "last_updated": "2026-12-07",
   "source_status": "live",
   "sources": {
     "rkr": "Finans Danmark Statistikbank",
@@ -17,7 +17,7 @@
         "period": "2026M10",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB010&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:38.751173+00:00",
+        "retrieved_at": "2026-12-07T12:45:32.690424+00:00",
         "status": "live"
       },
       "days_on_market": {
@@ -26,7 +26,7 @@
         "period": "2026M10",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB030&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:40.334333+00:00",
+        "retrieved_at": "2026-12-07T12:45:34.269223+00:00",
         "status": "live"
       },
       "sales_latest_quarter": {
@@ -35,7 +35,7 @@
         "period": "2026K2",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:41.937749+00:00",
+        "retrieved_at": "2026-12-07T12:45:35.676344+00:00",
         "status": "live"
       },
       "sales_same_quarter_last_year": {
@@ -44,11 +44,11 @@
         "period": "2025K2",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:43.528356+00:00",
+        "retrieved_at": "2026-12-07T12:45:37.102154+00:00",
         "status": "live"
       }
     },
-    "price_reduction_rate": 0.467,
+    "price_reduction_rate": 0.465,
     "avg_reduction_magnitude": 0.061,
     "amort_free_share": 0.4869,
     "asking_price_nowcast": {
@@ -73,33 +73,33 @@
         "latest_value": 81880.0,
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:45.122652+00:00",
+        "retrieved_at": "2026-12-07T12:45:38.707016+00:00",
         "status": "live",
         "yoy_change_pct": 3.48
       },
       "boliga_realtime": {
         "median_dkk_sqm": 76041,
-        "mean_dkk_sqm": 78148,
-        "sample_size": 1930,
+        "mean_dkk_sqm": 78139,
+        "sample_size": 1932,
         "municipality_code": 101,
         "source": "Boliga API",
-        "retrieved_at": "2026-12-06T11:27:37.171094+00:00",
+        "retrieved_at": "2026-12-07T12:45:31.127173+00:00",
         "status": "live"
       }
     },
     "source_status": "live",
     "provenance": {
       "boliga": {
-        "price_reduction_rate": 0.467,
+        "price_reduction_rate": 0.465,
         "avg_reduction_magnitude": 0.061,
-        "listings_sample_size": 3015,
+        "listings_sample_size": 3016,
         "asking_price_sqm_median": 76041,
-        "asking_price_sqm_mean": 78148,
-        "asking_price_sample_size": 1930,
+        "asking_price_sqm_mean": 78139,
+        "asking_price_sample_size": 1932,
         "municipality_code": 101,
         "status": "live",
         "source": "Boliga API",
-        "retrieved_at": "2026-12-06T11:27:37.171094+00:00"
+        "retrieved_at": "2026-12-07T12:45:31.127173+00:00"
       },
       "rkr": {
         "active_listings": {
@@ -108,7 +108,7 @@
           "period": "2026M10",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB010&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:38.751173+00:00",
+          "retrieved_at": "2026-12-07T12:45:32.690424+00:00",
           "status": "live"
         },
         "days_on_market": {
@@ -117,7 +117,7 @@
           "period": "2026M10",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB030&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:40.334333+00:00",
+          "retrieved_at": "2026-12-07T12:45:34.269223+00:00",
           "status": "live"
         },
         "sales_latest_quarter": {
@@ -126,7 +126,7 @@
           "period": "2026K2",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:41.937749+00:00",
+          "retrieved_at": "2026-12-07T12:45:35.676344+00:00",
           "status": "live"
         },
         "sales_same_quarter_last_year": {
@@ -135,7 +135,7 @@
           "period": "2025K2",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:43.528356+00:00",
+          "retrieved_at": "2026-12-07T12:45:37.102154+00:00",
           "status": "live"
         }
       },
@@ -160,7 +160,7 @@
         "latest_value": 81880.0,
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:45.122652+00:00",
+        "retrieved_at": "2026-12-07T12:45:38.707016+00:00",
         "status": "live",
         "yoy_change_pct": 3.48
       },
@@ -171,7 +171,7 @@
           "period": "2026K3",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UL30&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:21.872329+00:00",
+          "retrieved_at": "2026-12-07T12:45:15.536050+00:00",
           "status": "live"
         },
         "total": {
@@ -180,7 +180,7 @@
           "period": "2026K3",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UL30&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:23.495823+00:00",
+          "retrieved_at": "2026-12-07T12:45:17.103831+00:00",
           "status": "live"
         }
       }
@@ -197,7 +197,7 @@
         "period": "2026M10",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB010&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:55.754625+00:00",
+        "retrieved_at": "2026-12-07T12:45:49.008025+00:00",
         "status": "live"
       },
       "days_on_market": {
@@ -206,7 +206,7 @@
         "period": "2026M10",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB030&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:57.331631+00:00",
+        "retrieved_at": "2026-12-07T12:45:50.380868+00:00",
         "status": "live"
       },
       "sales_latest_quarter": {
@@ -215,7 +215,7 @@
         "period": "2026K2",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:27:58.932605+00:00",
+        "retrieved_at": "2026-12-07T12:45:51.884865+00:00",
         "status": "live"
       },
       "sales_same_quarter_last_year": {
@@ -224,11 +224,11 @@
         "period": "2025K2",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:00.477001+00:00",
+        "retrieved_at": "2026-12-07T12:45:53.264998+00:00",
         "status": "live"
       }
     },
-    "price_reduction_rate": 0.459,
+    "price_reduction_rate": 0.456,
     "avg_reduction_magnitude": 0.061,
     "amort_free_share": 0.4869,
     "asking_price_nowcast": {
@@ -253,33 +253,33 @@
         "latest_value": 80248.0,
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:02.026861+00:00",
+        "retrieved_at": "2026-12-07T12:45:54.608065+00:00",
         "status": "live",
         "yoy_change_pct": 1.97
       },
       "boliga_realtime": {
-        "median_dkk_sqm": 74375,
-        "mean_dkk_sqm": 77128,
-        "sample_size": 224,
+        "median_dkk_sqm": 74589,
+        "mean_dkk_sqm": 77111,
+        "sample_size": 225,
         "municipality_code": 101,
         "source": "Boliga API",
-        "retrieved_at": "2026-12-06T11:27:54.156396+00:00",
+        "retrieved_at": "2026-12-07T12:45:47.605070+00:00",
         "status": "live"
       }
     },
     "source_status": "live",
     "provenance": {
       "boliga": {
-        "price_reduction_rate": 0.459,
+        "price_reduction_rate": 0.456,
         "avg_reduction_magnitude": 0.061,
-        "listings_sample_size": 2080,
-        "asking_price_sqm_median": 74375,
-        "asking_price_sqm_mean": 77128,
-        "asking_price_sample_size": 224,
+        "listings_sample_size": 2084,
+        "asking_price_sqm_median": 74589,
+        "asking_price_sqm_mean": 77111,
+        "asking_price_sample_size": 225,
         "municipality_code": 101,
         "status": "live",
         "source": "Boliga API",
-        "retrieved_at": "2026-12-06T11:27:54.156396+00:00"
+        "retrieved_at": "2026-12-07T12:45:47.605070+00:00"
       },
       "rkr": {
         "active_listings": {
@@ -288,7 +288,7 @@
           "period": "2026M10",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB010&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:55.754625+00:00",
+          "retrieved_at": "2026-12-07T12:45:49.008025+00:00",
           "status": "live"
         },
         "days_on_market": {
@@ -297,7 +297,7 @@
           "period": "2026M10",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB030&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:57.331631+00:00",
+          "retrieved_at": "2026-12-07T12:45:50.380868+00:00",
           "status": "live"
         },
         "sales_latest_quarter": {
@@ -306,7 +306,7 @@
           "period": "2026K2",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:58.932605+00:00",
+          "retrieved_at": "2026-12-07T12:45:51.884865+00:00",
           "status": "live"
         },
         "sales_same_quarter_last_year": {
@@ -315,7 +315,7 @@
           "period": "2025K2",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:28:00.477001+00:00",
+          "retrieved_at": "2026-12-07T12:45:53.264998+00:00",
           "status": "live"
         }
       },
@@ -340,7 +340,7 @@
         "latest_value": 80248.0,
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:02.026861+00:00",
+        "retrieved_at": "2026-12-07T12:45:54.608065+00:00",
         "status": "live",
         "yoy_change_pct": 1.97
       },
@@ -351,7 +351,7 @@
           "period": "2026K3",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UL30&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:21.872329+00:00",
+          "retrieved_at": "2026-12-07T12:45:15.536050+00:00",
           "status": "live"
         },
         "total": {
@@ -360,7 +360,7 @@
           "period": "2026K3",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UL30&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:23.495823+00:00",
+          "retrieved_at": "2026-12-07T12:45:17.103831+00:00",
           "status": "live"
         }
       }
@@ -377,7 +377,7 @@
         "period": "2026M10",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB010&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:04.453611+00:00",
+        "retrieved_at": "2026-12-07T12:45:56.888586+00:00",
         "status": "live"
       },
       "days_on_market": {
@@ -386,7 +386,7 @@
         "period": "2026M10",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB030&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:06.069954+00:00",
+        "retrieved_at": "2026-12-07T12:45:58.221293+00:00",
         "status": "live"
       },
       "sales_latest_quarter": {
@@ -395,7 +395,7 @@
         "period": "2026K2",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:07.653209+00:00",
+        "retrieved_at": "2026-12-07T12:45:59.599415+00:00",
         "status": "live"
       },
       "sales_same_quarter_last_year": {
@@ -404,7 +404,7 @@
         "period": "2025K2",
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:09.253714+00:00",
+        "retrieved_at": "2026-12-07T12:46:01.046721+00:00",
         "status": "live"
       }
     },
@@ -433,7 +433,7 @@
         "latest_value": 86595.0,
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:10.804379+00:00",
+        "retrieved_at": "2026-12-07T12:46:02.414341+00:00",
         "status": "live",
         "yoy_change_pct": 10.44
       },
@@ -443,7 +443,7 @@
         "sample_size": 207,
         "municipality_code": 147,
         "source": "Boliga API",
-        "retrieved_at": "2026-12-06T11:28:02.874684+00:00",
+        "retrieved_at": "2026-12-07T12:45:55.463988+00:00",
         "status": "live"
       }
     },
@@ -459,7 +459,7 @@
         "municipality_code": 147,
         "status": "live",
         "source": "Boliga API",
-        "retrieved_at": "2026-12-06T11:28:02.874684+00:00"
+        "retrieved_at": "2026-12-07T12:45:55.463988+00:00"
       },
       "rkr": {
         "active_listings": {
@@ -468,7 +468,7 @@
           "period": "2026M10",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB010&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:28:04.453611+00:00",
+          "retrieved_at": "2026-12-07T12:45:56.888586+00:00",
           "status": "live"
         },
         "days_on_market": {
@@ -477,7 +477,7 @@
           "period": "2026M10",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB030&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:28:06.069954+00:00",
+          "retrieved_at": "2026-12-07T12:45:58.221293+00:00",
           "status": "live"
         },
         "sales_latest_quarter": {
@@ -486,7 +486,7 @@
           "period": "2026K2",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:28:07.653209+00:00",
+          "retrieved_at": "2026-12-07T12:45:59.599415+00:00",
           "status": "live"
         },
         "sales_same_quarter_last_year": {
@@ -495,7 +495,7 @@
           "period": "2025K2",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=BM020&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:28:09.253714+00:00",
+          "retrieved_at": "2026-12-07T12:46:01.046721+00:00",
           "status": "live"
         }
       },
@@ -520,7 +520,7 @@
         "latest_value": 86595.0,
         "source": "Finans Danmark Statistikbank",
         "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UDB020&PLanguage=0",
-        "retrieved_at": "2026-12-06T11:28:10.804379+00:00",
+        "retrieved_at": "2026-12-07T12:46:02.414341+00:00",
         "status": "live",
         "yoy_change_pct": 10.44
       },
@@ -531,7 +531,7 @@
           "period": "2026K3",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UL30&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:21.872329+00:00",
+          "retrieved_at": "2026-12-07T12:45:15.536050+00:00",
           "status": "live"
         },
         "total": {
@@ -540,7 +540,7 @@
           "period": "2026K3",
           "source": "Finans Danmark Statistikbank",
           "source_url": "https://rkr.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=UL30&PLanguage=0",
-          "retrieved_at": "2026-12-06T11:27:23.495823+00:00",
+          "retrieved_at": "2026-12-07T12:45:17.103831+00:00",
           "status": "live"
         }
       }
