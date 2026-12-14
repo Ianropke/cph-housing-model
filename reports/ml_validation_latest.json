@@ -1,6 +1,6 @@
 {
   "report_schema_version": 1,
-  "generated_at": "2026-12-13T17:05:42.206756+00:00",
+  "generated_at": "2026-12-14T18:38:43.675838+00:00",
   "model_type": "walk_forward_logistic_with_time_series_calibration",
   "deployed_model_validated": false,
   "feature_definition_version": "ews_live_v2_7f",
@@ -17,19 +17,19 @@
   "panel": {
     "panel_schema_version": 1,
     "status": "VALID",
-    "rows": 321,
-    "unique_snapshots": 321,
+    "rows": 324,
+    "unique_snapshots": 324,
     "segments": {
       "copenhagen_apartments": {
-        "rows": 107,
+        "rows": 108,
         "distinct_observation_periods": 2
       },
       "copenhagen_houses": {
-        "rows": 107,
+        "rows": 108,
         "distinct_observation_periods": 2
       },
       "frederiksberg_apartments": {
-        "rows": 107,
+        "rows": 108,
         "distinct_observation_periods": 2
       }
     },
