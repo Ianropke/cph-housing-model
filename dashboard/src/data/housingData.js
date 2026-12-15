@@ -19,7 +19,7 @@ export const earlyWarningIndicators = [
     "baseline": "<3pp",
     "status": "RED",
     "description": "Price growth 19.0% vs wage growth 3.2% (YoY (Udvidet))",
-    "freshness_weight": 0.729,
+    "freshness_weight": 0.725,
     "last_updated": "2026-11-30"
   },
   {
@@ -30,7 +30,7 @@ export const earlyWarningIndicators = [
     "status": "GREEN",
     "description": "Months of supply: 5.6 (baseline: 4.5)",
     "freshness_weight": 1.0,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   {
     "id": "EWI-3",
@@ -39,8 +39,8 @@ export const earlyWarningIndicators = [
     "baseline": "AMBER at -10%",
     "status": "RED",
     "description": "Price YoY: +19.0%, Volume YoY: -20.7%",
-    "freshness_weight": 0.961,
-    "last_updated": "2026-12-14"
+    "freshness_weight": 0.959,
+    "last_updated": "2026-12-15"
   },
   {
     "id": "EWI-4",
@@ -50,7 +50,7 @@ export const earlyWarningIndicators = [
     "status": "AMBER",
     "description": "46% of listings reduced, avg 6.1%",
     "freshness_weight": 1.0,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   {
     "id": "EWI-5",
@@ -60,7 +60,7 @@ export const earlyWarningIndicators = [
     "status": "RED",
     "description": "Median liggetid er 102 dage (Rullende \u03bc: 58.7, \u03c3: 3.4, AMBER >62.1d)",
     "freshness_weight": 1.0,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   {
     "id": "EWI-6",
@@ -69,7 +69,7 @@ export const earlyWarningIndicators = [
     "baseline": "Dynamisk Z-score",
     "status": "AMBER",
     "description": "Price-to-rent ratio er 1.249 (Rullende \u03bc: 1.046, \u03c3: 0.108, AMBER >1.209)",
-    "freshness_weight": 0.788,
+    "freshness_weight": 0.784,
     "last_updated": "2026-11-30"
   },
   {
@@ -80,7 +80,7 @@ export const earlyWarningIndicators = [
     "status": "GREEN",
     "description": "Afdragsfri andel er 48.7% (AMBER >50%, RED >60%)",
     "freshness_weight": 1.0,
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   {
     "id": "EWI-8",
@@ -89,7 +89,7 @@ export const earlyWarningIndicators = [
     "baseline": "<30%",
     "status": "RED",
     "description": "Debt-Servicing Ratio (DSR) er 41.8% (AMBER 30-40%, RED >40%)",
-    "freshness_weight": 0.902,
+    "freshness_weight": 0.896,
     "last_updated": "2026-12-01"
   },
   {
@@ -99,7 +99,7 @@ export const earlyWarningIndicators = [
     "baseline": "<4.0%",
     "status": "GREEN",
     "description": "Ledighed er 3.1% (AMBER >4.0%, RED >5.5%)",
-    "freshness_weight": 0.724,
+    "freshness_weight": 0.707,
     "last_updated": "2026-11-30"
   }
 ];
@@ -113,7 +113,7 @@ export const ewiModes = {
         "baseline": "<3pp",
         "status": "RED",
         "description": "Price growth 19.0% vs wage growth 3.2% (YoY (Original))",
-        "freshness_weight": 0.729,
+        "freshness_weight": 0.725,
         "last_updated": "2026-11-30"
       },
       {
@@ -124,7 +124,7 @@ export const ewiModes = {
         "status": "GREEN",
         "description": "Months of supply: 5.6 (baseline: 4.5)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-3",
@@ -133,8 +133,8 @@ export const ewiModes = {
         "baseline": "AMBER at -10%",
         "status": "RED",
         "description": "Price YoY: +19.0%, Volume YoY: -20.7%",
-        "freshness_weight": 0.961,
-        "last_updated": "2026-12-14"
+        "freshness_weight": 0.959,
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-4",
@@ -144,7 +144,7 @@ export const ewiModes = {
         "status": "AMBER",
         "description": "46% of listings reduced, avg 6.1%",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-5",
@@ -154,7 +154,7 @@ export const ewiModes = {
         "status": "RED",
         "description": "Median liggetid er 102 dage (Rullende \u03bc: 58.7, \u03c3: 3.4, AMBER >62.1d)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-6",
@@ -163,7 +163,7 @@ export const ewiModes = {
         "baseline": "Dynamisk Z-score",
         "status": "AMBER",
         "description": "Price-to-rent ratio er 1.249 (Rullende \u03bc: 1.046, \u03c3: 0.108, AMBER >1.209)",
-        "freshness_weight": 0.788,
+        "freshness_weight": 0.784,
         "last_updated": "2026-11-30"
       },
       {
@@ -174,7 +174,7 @@ export const ewiModes = {
         "status": "GREEN",
         "description": "Afdragsfri andel er 48.7% (AMBER >50%, RED >60%)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-8",
@@ -183,7 +183,7 @@ export const ewiModes = {
         "baseline": "<30%",
         "status": "RED",
         "description": "Debt-Servicing Ratio (DSR) er 41.8% (AMBER 30-40%, RED >40%)",
-        "freshness_weight": 0.902,
+        "freshness_weight": 0.896,
         "last_updated": "2026-12-01"
       },
       {
@@ -193,7 +193,7 @@ export const ewiModes = {
         "baseline": "<4.0%",
         "status": "GREEN",
         "description": "Ledighed er 3.1% (AMBER >4.0%, RED >5.5%)",
-        "freshness_weight": 0.724,
+        "freshness_weight": 0.707,
         "last_updated": "2026-11-30"
       }
     ],
@@ -207,8 +207,8 @@ export const ewiModes = {
         "components": {
           "mc_downside": 0.1,
           "max_risk_severity_pct": 0,
-          "ewi_contribution": 47.3,
-          "avg_data_freshness": 0.95
+          "ewi_contribution": 47.1,
+          "avg_data_freshness": 0.94
         }
       },
       "12m": {
@@ -217,8 +217,8 @@ export const ewiModes = {
         "components": {
           "mc_downside": 0,
           "max_risk_severity_pct": 0,
-          "ewi_contribution": 47.3,
-          "avg_data_freshness": 0.95
+          "ewi_contribution": 47.1,
+          "avg_data_freshness": 0.94
         }
       }
     },
@@ -228,39 +228,39 @@ export const ewiModes = {
         "last_updated": "2026-11-30",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.922,
+        "freshness_weight": 0.917,
         "next_expected_update": "2027-02-28"
       },
       "rkr_udb010": {
         "label": "Udbud og liggetid (RKR UDB010/UDB030)",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Monthly",
         "source": "Finans Danmark Statistikbank",
         "freshness_weight": 1.0,
-        "next_expected_update": "2027-01-14"
+        "next_expected_update": "2027-01-15"
       },
       "boliga_listings": {
         "label": "Prisreduktioner p\u00e5 aktive annoncer",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Daily",
         "source": "Boliga API",
         "freshness_weight": 1.0,
-        "next_expected_update": "2026-12-15"
+        "next_expected_update": "2026-12-16"
       },
       "rkr_ul10": {
         "label": "Afdragsfrihed (UL30)",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Quarterly",
         "source": "Finansdanmark",
         "freshness_weight": 1.0,
-        "next_expected_update": "2027-03-14"
+        "next_expected_update": "2027-03-15"
       },
       "ecb_rates": {
         "label": "ECB renter",
         "last_updated": "2026-12-01",
         "frequency": "Monthly",
         "source": "ECB / Nationalbanken",
-        "freshness_weight": 0.741,
+        "freshness_weight": 0.724,
         "next_expected_update": "2027-01-01"
       },
       "wage_data": {
@@ -268,7 +268,7 @@ export const ewiModes = {
         "last_updated": "2026-08-28",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik SBLON1",
-        "freshness_weight": 0.536,
+        "freshness_weight": 0.533,
         "next_expected_update": "2026-11-28"
       },
       "nationalbanken_rates": {
@@ -276,7 +276,7 @@ export const ewiModes = {
         "last_updated": "2026-12-01",
         "frequency": "Monthly",
         "source": "Nationalbanken",
-        "freshness_weight": 0.861,
+        "freshness_weight": 0.851,
         "next_expected_update": "2027-01-01"
       },
       "dst_aku111": {
@@ -284,7 +284,7 @@ export const ewiModes = {
         "last_updated": "2026-11-30",
         "frequency": "Monthly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.724,
+        "freshness_weight": 0.707,
         "next_expected_update": "2026-12-30"
       },
       "dst_hus1": {
@@ -292,7 +292,7 @@ export const ewiModes = {
         "last_updated": "2026-10-14",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.655,
+        "freshness_weight": 0.651,
         "next_expected_update": "2027-01-14"
       },
       "dst_indkp107": {
@@ -300,7 +300,7 @@ export const ewiModes = {
         "last_updated": "2026-11-13",
         "frequency": "Annual",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.943,
+        "freshness_weight": 0.941,
         "next_expected_update": "2027-11-13"
       }
     },
@@ -317,7 +317,7 @@ export const ewiModes = {
         "baseline": "<4pp",
         "status": "RED",
         "description": "Price growth 19.0% vs wage growth 3.2% (YoY (Udvidet))",
-        "freshness_weight": 0.729,
+        "freshness_weight": 0.725,
         "last_updated": "2026-11-30"
       },
       {
@@ -328,7 +328,7 @@ export const ewiModes = {
         "status": "GREEN",
         "description": "Months of supply: 5.6 (baseline: 4.5)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-3",
@@ -337,8 +337,8 @@ export const ewiModes = {
         "baseline": "AMBER at -10%",
         "status": "RED",
         "description": "Price YoY: +19.0%, Volume YoY: -20.7%",
-        "freshness_weight": 0.961,
-        "last_updated": "2026-12-14"
+        "freshness_weight": 0.959,
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-4",
@@ -348,7 +348,7 @@ export const ewiModes = {
         "status": "AMBER",
         "description": "46% of listings reduced, avg 6.1%",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-5",
@@ -358,7 +358,7 @@ export const ewiModes = {
         "status": "RED",
         "description": "Median liggetid er 102 dage (Rullende \u03bc: 58.7, \u03c3: 3.4, AMBER >62.1d)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-6",
@@ -367,7 +367,7 @@ export const ewiModes = {
         "baseline": "Dynamisk Z-score",
         "status": "AMBER",
         "description": "Price-to-rent ratio er 1.249 (Rullende \u03bc: 1.046, \u03c3: 0.108, AMBER >1.209)",
-        "freshness_weight": 0.788,
+        "freshness_weight": 0.784,
         "last_updated": "2026-11-30"
       },
       {
@@ -378,7 +378,7 @@ export const ewiModes = {
         "status": "GREEN",
         "description": "Afdragsfri andel er 48.7% (AMBER >50%, RED >60%)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-8",
@@ -387,7 +387,7 @@ export const ewiModes = {
         "baseline": "<30%",
         "status": "RED",
         "description": "Debt-Servicing Ratio (DSR) er 41.8% (AMBER 30-40%, RED >40%)",
-        "freshness_weight": 0.902,
+        "freshness_weight": 0.896,
         "last_updated": "2026-12-01"
       },
       {
@@ -397,7 +397,7 @@ export const ewiModes = {
         "baseline": "<4.0%",
         "status": "GREEN",
         "description": "Ledighed er 3.1% (AMBER >4.0%, RED >5.5%)",
-        "freshness_weight": 0.724,
+        "freshness_weight": 0.707,
         "last_updated": "2026-11-30"
       }
     ],
@@ -411,8 +411,8 @@ export const ewiModes = {
         "components": {
           "mc_downside": 0.1,
           "max_risk_severity_pct": 0,
-          "ewi_contribution": 47.3,
-          "avg_data_freshness": 0.95
+          "ewi_contribution": 47.1,
+          "avg_data_freshness": 0.94
         }
       },
       "12m": {
@@ -421,8 +421,8 @@ export const ewiModes = {
         "components": {
           "mc_downside": 0,
           "max_risk_severity_pct": 0,
-          "ewi_contribution": 47.3,
-          "avg_data_freshness": 0.95
+          "ewi_contribution": 47.1,
+          "avg_data_freshness": 0.94
         }
       }
     },
@@ -432,39 +432,39 @@ export const ewiModes = {
         "last_updated": "2026-11-30",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.922,
+        "freshness_weight": 0.917,
         "next_expected_update": "2027-02-28"
       },
       "rkr_udb010": {
         "label": "Udbud og liggetid (RKR UDB010/UDB030)",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Monthly",
         "source": "Finans Danmark Statistikbank",
         "freshness_weight": 1.0,
-        "next_expected_update": "2027-01-14"
+        "next_expected_update": "2027-01-15"
       },
       "boliga_listings": {
         "label": "Prisreduktioner p\u00e5 aktive annoncer",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Daily",
         "source": "Boliga API",
         "freshness_weight": 1.0,
-        "next_expected_update": "2026-12-15"
+        "next_expected_update": "2026-12-16"
       },
       "rkr_ul10": {
         "label": "Afdragsfrihed (UL30)",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Quarterly",
         "source": "Finansdanmark",
         "freshness_weight": 1.0,
-        "next_expected_update": "2027-03-14"
+        "next_expected_update": "2027-03-15"
       },
       "ecb_rates": {
         "label": "ECB renter",
         "last_updated": "2026-12-01",
         "frequency": "Monthly",
         "source": "ECB / Nationalbanken",
-        "freshness_weight": 0.741,
+        "freshness_weight": 0.724,
         "next_expected_update": "2027-01-01"
       },
       "wage_data": {
@@ -472,7 +472,7 @@ export const ewiModes = {
         "last_updated": "2026-08-28",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik SBLON1",
-        "freshness_weight": 0.536,
+        "freshness_weight": 0.533,
         "next_expected_update": "2026-11-28"
       },
       "nationalbanken_rates": {
@@ -480,7 +480,7 @@ export const ewiModes = {
         "last_updated": "2026-12-01",
         "frequency": "Monthly",
         "source": "Nationalbanken",
-        "freshness_weight": 0.861,
+        "freshness_weight": 0.851,
         "next_expected_update": "2027-01-01"
       },
       "dst_aku111": {
@@ -488,7 +488,7 @@ export const ewiModes = {
         "last_updated": "2026-11-30",
         "frequency": "Monthly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.724,
+        "freshness_weight": 0.707,
         "next_expected_update": "2026-12-30"
       },
       "dst_hus1": {
@@ -496,7 +496,7 @@ export const ewiModes = {
         "last_updated": "2026-10-14",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.655,
+        "freshness_weight": 0.651,
         "next_expected_update": "2027-01-14"
       },
       "dst_indkp107": {
@@ -504,7 +504,7 @@ export const ewiModes = {
         "last_updated": "2026-11-13",
         "frequency": "Annual",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.943,
+        "freshness_weight": 0.941,
         "next_expected_update": "2027-11-13"
       }
     },
@@ -521,7 +521,7 @@ export const ewiModes = {
         "baseline": "<3pp",
         "status": "RED",
         "description": "Price growth 11.1% vs wage growth 3.2% (3-\u00e5rs gl. gennemsnit)",
-        "freshness_weight": 0.729,
+        "freshness_weight": 0.725,
         "last_updated": "2026-11-30"
       },
       {
@@ -532,7 +532,7 @@ export const ewiModes = {
         "status": "GREEN",
         "description": "Months of supply: 5.6 (baseline: 4.5)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-3",
@@ -541,8 +541,8 @@ export const ewiModes = {
         "baseline": "AMBER at -10%",
         "status": "RED",
         "description": "Price YoY: +19.0%, Volume YoY: -20.7%",
-        "freshness_weight": 0.961,
-        "last_updated": "2026-12-14"
+        "freshness_weight": 0.959,
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-4",
@@ -552,7 +552,7 @@ export const ewiModes = {
         "status": "AMBER",
         "description": "46% of listings reduced, avg 6.1%",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-5",
@@ -562,7 +562,7 @@ export const ewiModes = {
         "status": "RED",
         "description": "Median liggetid er 102 dage (Rullende \u03bc: 58.7, \u03c3: 3.4, AMBER >62.1d)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-6",
@@ -571,7 +571,7 @@ export const ewiModes = {
         "baseline": "Dynamisk Z-score",
         "status": "AMBER",
         "description": "Price-to-rent ratio er 1.249 (Rullende \u03bc: 1.046, \u03c3: 0.108, AMBER >1.209)",
-        "freshness_weight": 0.788,
+        "freshness_weight": 0.784,
         "last_updated": "2026-11-30"
       },
       {
@@ -582,7 +582,7 @@ export const ewiModes = {
         "status": "GREEN",
         "description": "Afdragsfri andel er 48.7% (AMBER >50%, RED >60%)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-8",
@@ -591,7 +591,7 @@ export const ewiModes = {
         "baseline": "<30%",
         "status": "RED",
         "description": "Debt-Servicing Ratio (DSR) er 41.8% (AMBER 30-40%, RED >40%)",
-        "freshness_weight": 0.902,
+        "freshness_weight": 0.896,
         "last_updated": "2026-12-01"
       },
       {
@@ -601,7 +601,7 @@ export const ewiModes = {
         "baseline": "<4.0%",
         "status": "GREEN",
         "description": "Ledighed er 3.1% (AMBER >4.0%, RED >5.5%)",
-        "freshness_weight": 0.724,
+        "freshness_weight": 0.707,
         "last_updated": "2026-11-30"
       }
     ],
@@ -615,8 +615,8 @@ export const ewiModes = {
         "components": {
           "mc_downside": 0.1,
           "max_risk_severity_pct": 0,
-          "ewi_contribution": 47.3,
-          "avg_data_freshness": 0.95
+          "ewi_contribution": 47.1,
+          "avg_data_freshness": 0.94
         }
       },
       "12m": {
@@ -625,8 +625,8 @@ export const ewiModes = {
         "components": {
           "mc_downside": 0,
           "max_risk_severity_pct": 0,
-          "ewi_contribution": 47.3,
-          "avg_data_freshness": 0.95
+          "ewi_contribution": 47.1,
+          "avg_data_freshness": 0.94
         }
       }
     },
@@ -636,39 +636,39 @@ export const ewiModes = {
         "last_updated": "2026-11-30",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.922,
+        "freshness_weight": 0.917,
         "next_expected_update": "2027-02-28"
       },
       "rkr_udb010": {
         "label": "Udbud og liggetid (RKR UDB010/UDB030)",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Monthly",
         "source": "Finans Danmark Statistikbank",
         "freshness_weight": 1.0,
-        "next_expected_update": "2027-01-14"
+        "next_expected_update": "2027-01-15"
       },
       "boliga_listings": {
         "label": "Prisreduktioner p\u00e5 aktive annoncer",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Daily",
         "source": "Boliga API",
         "freshness_weight": 1.0,
-        "next_expected_update": "2026-12-15"
+        "next_expected_update": "2026-12-16"
       },
       "rkr_ul10": {
         "label": "Afdragsfrihed (UL30)",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Quarterly",
         "source": "Finansdanmark",
         "freshness_weight": 1.0,
-        "next_expected_update": "2027-03-14"
+        "next_expected_update": "2027-03-15"
       },
       "ecb_rates": {
         "label": "ECB renter",
         "last_updated": "2026-12-01",
         "frequency": "Monthly",
         "source": "ECB / Nationalbanken",
-        "freshness_weight": 0.741,
+        "freshness_weight": 0.724,
         "next_expected_update": "2027-01-01"
       },
       "wage_data": {
@@ -676,7 +676,7 @@ export const ewiModes = {
         "last_updated": "2026-08-28",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik SBLON1",
-        "freshness_weight": 0.536,
+        "freshness_weight": 0.533,
         "next_expected_update": "2026-11-28"
       },
       "nationalbanken_rates": {
@@ -684,7 +684,7 @@ export const ewiModes = {
         "last_updated": "2026-12-01",
         "frequency": "Monthly",
         "source": "Nationalbanken",
-        "freshness_weight": 0.861,
+        "freshness_weight": 0.851,
         "next_expected_update": "2027-01-01"
       },
       "dst_aku111": {
@@ -692,7 +692,7 @@ export const ewiModes = {
         "last_updated": "2026-11-30",
         "frequency": "Monthly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.724,
+        "freshness_weight": 0.707,
         "next_expected_update": "2026-12-30"
       },
       "dst_hus1": {
@@ -700,7 +700,7 @@ export const ewiModes = {
         "last_updated": "2026-10-14",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.655,
+        "freshness_weight": 0.651,
         "next_expected_update": "2027-01-14"
       },
       "dst_indkp107": {
@@ -708,7 +708,7 @@ export const ewiModes = {
         "last_updated": "2026-11-13",
         "frequency": "Annual",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.943,
+        "freshness_weight": 0.941,
         "next_expected_update": "2027-11-13"
       }
     },
@@ -725,7 +725,7 @@ export const ewiModes = {
         "baseline": "<3pp",
         "status": "AMBER",
         "description": "Price growth 7.6% vs wage growth 3.2% (5-\u00e5rs gl. gennemsnit)",
-        "freshness_weight": 0.729,
+        "freshness_weight": 0.725,
         "last_updated": "2026-11-30"
       },
       {
@@ -736,7 +736,7 @@ export const ewiModes = {
         "status": "GREEN",
         "description": "Months of supply: 5.6 (baseline: 4.5)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-3",
@@ -745,8 +745,8 @@ export const ewiModes = {
         "baseline": "AMBER at -10%",
         "status": "RED",
         "description": "Price YoY: +19.0%, Volume YoY: -20.7%",
-        "freshness_weight": 0.961,
-        "last_updated": "2026-12-14"
+        "freshness_weight": 0.959,
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-4",
@@ -756,7 +756,7 @@ export const ewiModes = {
         "status": "AMBER",
         "description": "46% of listings reduced, avg 6.1%",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-5",
@@ -766,7 +766,7 @@ export const ewiModes = {
         "status": "RED",
         "description": "Median liggetid er 102 dage (Rullende \u03bc: 58.7, \u03c3: 3.4, AMBER >62.1d)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-6",
@@ -775,7 +775,7 @@ export const ewiModes = {
         "baseline": "Dynamisk Z-score",
         "status": "AMBER",
         "description": "Price-to-rent ratio er 1.249 (Rullende \u03bc: 1.046, \u03c3: 0.108, AMBER >1.209)",
-        "freshness_weight": 0.788,
+        "freshness_weight": 0.784,
         "last_updated": "2026-11-30"
       },
       {
@@ -786,7 +786,7 @@ export const ewiModes = {
         "status": "GREEN",
         "description": "Afdragsfri andel er 48.7% (AMBER >50%, RED >60%)",
         "freshness_weight": 1.0,
-        "last_updated": "2026-12-14"
+        "last_updated": "2026-12-15"
       },
       {
         "id": "EWI-8",
@@ -795,7 +795,7 @@ export const ewiModes = {
         "baseline": "<30%",
         "status": "RED",
         "description": "Debt-Servicing Ratio (DSR) er 41.8% (AMBER 30-40%, RED >40%)",
-        "freshness_weight": 0.902,
+        "freshness_weight": 0.896,
         "last_updated": "2026-12-01"
       },
       {
@@ -805,7 +805,7 @@ export const ewiModes = {
         "baseline": "<4.0%",
         "status": "GREEN",
         "description": "Ledighed er 3.1% (AMBER >4.0%, RED >5.5%)",
-        "freshness_weight": 0.724,
+        "freshness_weight": 0.707,
         "last_updated": "2026-11-30"
       }
     ],
@@ -814,13 +814,13 @@ export const ewiModes = {
     "alertLevel": "HIGH",
     "maxRiskIndex": {
       "6m": {
-        "score": 12,
+        "score": 11,
         "label": "LAV",
         "components": {
           "mc_downside": 0.1,
           "max_risk_severity_pct": 0,
-          "ewi_contribution": 37.5,
-          "avg_data_freshness": 0.95
+          "ewi_contribution": 37.3,
+          "avg_data_freshness": 0.94
         }
       },
       "12m": {
@@ -829,8 +829,8 @@ export const ewiModes = {
         "components": {
           "mc_downside": 0,
           "max_risk_severity_pct": 0,
-          "ewi_contribution": 37.5,
-          "avg_data_freshness": 0.95
+          "ewi_contribution": 37.3,
+          "avg_data_freshness": 0.94
         }
       }
     },
@@ -840,39 +840,39 @@ export const ewiModes = {
         "last_updated": "2026-11-30",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.922,
+        "freshness_weight": 0.917,
         "next_expected_update": "2027-02-28"
       },
       "rkr_udb010": {
         "label": "Udbud og liggetid (RKR UDB010/UDB030)",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Monthly",
         "source": "Finans Danmark Statistikbank",
         "freshness_weight": 1.0,
-        "next_expected_update": "2027-01-14"
+        "next_expected_update": "2027-01-15"
       },
       "boliga_listings": {
         "label": "Prisreduktioner p\u00e5 aktive annoncer",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Daily",
         "source": "Boliga API",
         "freshness_weight": 1.0,
-        "next_expected_update": "2026-12-15"
+        "next_expected_update": "2026-12-16"
       },
       "rkr_ul10": {
         "label": "Afdragsfrihed (UL30)",
-        "last_updated": "2026-12-14",
+        "last_updated": "2026-12-15",
         "frequency": "Quarterly",
         "source": "Finansdanmark",
         "freshness_weight": 1.0,
-        "next_expected_update": "2027-03-14"
+        "next_expected_update": "2027-03-15"
       },
       "ecb_rates": {
         "label": "ECB renter",
         "last_updated": "2026-12-01",
         "frequency": "Monthly",
         "source": "ECB / Nationalbanken",
-        "freshness_weight": 0.741,
+        "freshness_weight": 0.724,
         "next_expected_update": "2027-01-01"
       },
       "wage_data": {
@@ -880,7 +880,7 @@ export const ewiModes = {
         "last_updated": "2026-08-28",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik SBLON1",
-        "freshness_weight": 0.536,
+        "freshness_weight": 0.533,
         "next_expected_update": "2026-11-28"
       },
       "nationalbanken_rates": {
@@ -888,7 +888,7 @@ export const ewiModes = {
         "last_updated": "2026-12-01",
         "frequency": "Monthly",
         "source": "Nationalbanken",
-        "freshness_weight": 0.861,
+        "freshness_weight": 0.851,
         "next_expected_update": "2027-01-01"
       },
       "dst_aku111": {
@@ -896,7 +896,7 @@ export const ewiModes = {
         "last_updated": "2026-11-30",
         "frequency": "Monthly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.724,
+        "freshness_weight": 0.707,
         "next_expected_update": "2026-12-30"
       },
       "dst_hus1": {
@@ -904,7 +904,7 @@ export const ewiModes = {
         "last_updated": "2026-10-14",
         "frequency": "Quarterly",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.655,
+        "freshness_weight": 0.651,
         "next_expected_update": "2027-01-14"
       },
       "dst_indkp107": {
@@ -912,7 +912,7 @@ export const ewiModes = {
         "last_updated": "2026-11-13",
         "frequency": "Annual",
         "source": "Danmarks Statistik",
-        "freshness_weight": 0.943,
+        "freshness_weight": 0.941,
         "next_expected_update": "2027-11-13"
       }
     },
@@ -926,7 +926,7 @@ export const compositeScore = 13.5;
 export const freshnessWeightedComposite = 11.5;
 export const alertLevel = 'HIGH';
 export const mlCrashProbability = null;
-export const lastUpdated = '2026-12-14 · 2026Q2 Data';
+export const lastUpdated = '2026-12-15 · 2026Q2 Data';
 
 export const dataFreshness = {
   "dst_ej56": {
@@ -934,39 +934,39 @@ export const dataFreshness = {
     "last_updated": "2026-11-30",
     "frequency": "Quarterly",
     "source": "Danmarks Statistik",
-    "freshness_weight": 0.922,
+    "freshness_weight": 0.917,
     "next_expected_update": "2027-02-28"
   },
   "rkr_udb010": {
     "label": "Udbud og liggetid (RKR UDB010/UDB030)",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-15",
     "frequency": "Monthly",
     "source": "Finans Danmark Statistikbank",
     "freshness_weight": 1.0,
-    "next_expected_update": "2027-01-14"
+    "next_expected_update": "2027-01-15"
   },
   "boliga_listings": {
     "label": "Prisreduktioner p\u00e5 aktive annoncer",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-15",
     "frequency": "Daily",
     "source": "Boliga API",
     "freshness_weight": 1.0,
-    "next_expected_update": "2026-12-15"
+    "next_expected_update": "2026-12-16"
   },
   "rkr_ul10": {
     "label": "Afdragsfrihed (UL30)",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-15",
     "frequency": "Quarterly",
     "source": "Finansdanmark",
     "freshness_weight": 1.0,
-    "next_expected_update": "2027-03-14"
+    "next_expected_update": "2027-03-15"
   },
   "ecb_rates": {
     "label": "ECB renter",
     "last_updated": "2026-12-01",
     "frequency": "Monthly",
     "source": "ECB / Nationalbanken",
-    "freshness_weight": 0.741,
+    "freshness_weight": 0.724,
     "next_expected_update": "2027-01-01"
   },
   "wage_data": {
@@ -974,7 +974,7 @@ export const dataFreshness = {
     "last_updated": "2026-08-28",
     "frequency": "Quarterly",
     "source": "Danmarks Statistik SBLON1",
-    "freshness_weight": 0.536,
+    "freshness_weight": 0.533,
     "next_expected_update": "2026-11-28"
   },
   "nationalbanken_rates": {
@@ -982,7 +982,7 @@ export const dataFreshness = {
     "last_updated": "2026-12-01",
     "frequency": "Monthly",
     "source": "Nationalbanken",
-    "freshness_weight": 0.861,
+    "freshness_weight": 0.851,
     "next_expected_update": "2027-01-01"
   },
   "dst_aku111": {
@@ -990,7 +990,7 @@ export const dataFreshness = {
     "last_updated": "2026-11-30",
     "frequency": "Monthly",
     "source": "Danmarks Statistik",
-    "freshness_weight": 0.724,
+    "freshness_weight": 0.707,
     "next_expected_update": "2026-12-30"
   },
   "dst_hus1": {
@@ -998,7 +998,7 @@ export const dataFreshness = {
     "last_updated": "2026-10-14",
     "frequency": "Quarterly",
     "source": "Danmarks Statistik",
-    "freshness_weight": 0.655,
+    "freshness_weight": 0.651,
     "next_expected_update": "2027-01-14"
   },
   "dst_indkp107": {
@@ -1006,7 +1006,7 @@ export const dataFreshness = {
     "last_updated": "2026-11-13",
     "frequency": "Annual",
     "source": "Danmarks Statistik",
-    "freshness_weight": 0.943,
+    "freshness_weight": 0.941,
     "next_expected_update": "2027-11-13"
   }
 };
@@ -1018,8 +1018,8 @@ export const maxRiskIndex = {
     "components": {
       "mc_downside": 0.1,
       "max_risk_severity_pct": 0,
-      "ewi_contribution": 47.3,
-      "avg_data_freshness": 0.95
+      "ewi_contribution": 47.1,
+      "avg_data_freshness": 0.94
     }
   },
   "12m": {
@@ -1028,8 +1028,8 @@ export const maxRiskIndex = {
     "components": {
       "mc_downside": 0,
       "max_risk_severity_pct": 0,
-      "ewi_contribution": 47.3,
-      "avg_data_freshness": 0.95
+      "ewi_contribution": 47.1,
+      "avg_data_freshness": 0.94
     }
   }
 };
